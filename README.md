@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Suchit Chouhan</h1>
 <h3 align="center">Senior Software engineer | Backend Engineer | Python & Golang | AWS | Microservices | Distributed Systems | Kubernetes | Cloud-Native Development</h3>
 
-- 💬 Ask me about **Golang,Python**
+- 💬 Ask me about **Golang,Python,Rust**
 
 - 📫 How to reach me **suchitchouhan@outlook.com**
 
